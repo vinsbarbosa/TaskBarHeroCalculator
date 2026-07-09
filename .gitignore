@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environments
+.venv/
+venv/
+ENV/
+
+# Project generated artifacts and runs
+runs/
+Histórico Geral.xlsx
+*.xlsx
+
+# Editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
